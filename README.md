@@ -50,4 +50,4 @@ The sample compares exact start times. Services with varying lengths would need 
 
 ---
 
-[← jonatsoku3](https://github.com/jonatsoku3) &nbsp; · &nbsp; **04 / 04** &nbsp; · &nbsp; [Next project — JOJO DEV TV →](https://github.com/jonatsoku3/JOJODEV_TV)
+[← jonatsoku3](https://github.com/jonatsoku3) &nbsp; · &nbsp; **04 / 06** &nbsp; · &nbsp; [Next project — JobNextU →](https://github.com/jonatsoku3/JobNextU)
