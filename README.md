@@ -1,4 +1,4 @@
-# ![ChaiLai Nails & Spa](docs/neon/cover.svg?v=action1)
+# ![ChaiLai Nails & Spa](docs/neon/cover.svg?v=shift1)
 
 [Open the Thai booking site](https://v0-six-puce.vercel.app) · [Scheduling rules](booking.mjs) · [Tests](booking.test.mjs)
 
