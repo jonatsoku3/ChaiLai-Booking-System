@@ -1,4 +1,4 @@
-# ChaiLai Nails & Spa
+# ![ChaiLai Nails & Spa](docs/neon/cover.svg)
 
 [Open the Thai booking site](https://v0-six-puce.vercel.app) · [Scheduling rules](booking.mjs) · [Tests](booking.test.mjs)
 
@@ -7,7 +7,18 @@ Customers pick a service, choose a time and see which technicians can take the a
 **Full application** · React, TypeScript, Firebase Authentication and Firestore  
 **Public sample** · A standalone JavaScript adaptation of the booking rules with fictional data. The full application and its configuration stay private.
 
-## What happens at 2 PM?
+<details>
+<summary><strong>แนะนำโปรเจกต์ภาษาไทย</strong></summary>
+
+ตัวอย่างนี้แยกกฎการจองออกจากเว็บร้านทำเล็บ ใช้ข้อมูลสมมติทดสอบการเลือกช่าง การยกเลิกคิว และการคำนวณเงินมัดจำได้โดยไม่ต้องเชื่อมต่อ Firebase โค้ดแอปฉบับเต็มและการตั้งค่าระบบยังเป็นส่วนตัว
+
+</details>
+
+## Booking flow
+
+![Choose a service, find an available technician and recheck the slot before checkout.](docs/neon/flow.svg)
+
+### What happens at 2 PM?
 
 | Staff member | Calendar event | Appears at checkout? |
 | --- | --- | --- |
@@ -36,3 +47,7 @@ node --test booking.test.mjs
 ## Design limits
 
 The sample compares exact start times. Services with varying lengths would need interval overlap checks. A second client-side check can catch a changed calendar, but two customers could still submit at the same time. A production reservation service should claim the slot atomically on the server.
+
+---
+
+[← jonatsoku3](https://github.com/jonatsoku3) &nbsp; · &nbsp; **04 / 04** &nbsp; · &nbsp; [Next project — JOJO DEV TV →](https://github.com/jonatsoku3/JOJODEV_TV)
